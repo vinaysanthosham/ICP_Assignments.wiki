@@ -67,4 +67,11 @@ Reference:
           
           2) https://stackoverflow.com/questions/2227292/how-to-get-latitude-and-longitude-of-the-mobile-device-in-android
 
-Technical partner WIKI Link:https://github.com/sirisha1206/ASE_INCLASS/wiki/In-Class-Programming-5
+
+Technical partner:
+
+Name: Naga Sirisha Sunkara
+
+Class ID: 40
+
+ WIKI Link:https://github.com/sirisha1206/ASE_INCLASS/wiki/In-Class-Programming-5
